@@ -1,0 +1,11 @@
+django-celery-beat
+django-celery-results
+celery
+pillow
+setuptools
+django-tailwind[reload]
+python-decouple
+redis
+django-stubs 
+debugpy 
+jupyter
